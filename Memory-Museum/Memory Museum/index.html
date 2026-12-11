@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fishing for Memories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+
+  <header class="site-header">
+    <h1>FISHING FOR MEMORIES</h1>
+    <p>Rippling water in a busy city...</p>
+  </header>
+
+  <main class="game">
+
+    <section class="city">
+      <div class="building">
+        <h2>MEMORY MUSEUM</h2>
+        <p id="doorMessage">The door is locked.</p>
+
+        <a
+          id="museumDoor"
+          class="door-link locked"
+          href="elementary.html"
+          aria-disabled="true"
+        >
+          LOCKED
+        </a>
+      </div>
+    </section>
+
+    <section class="pond">
+      <h2>MEMORY POND</h2>
+
+      <div class="water">
+
+        <button class="fish-target" type="button" aria-label="Catch blue tang">
+          <img src="images/blue tang.png" alt="Blue tang fish" class="exhibit-fish">
+        </button>
+
+        <button class="fish-target" type="button" aria-label="Catch Pacific fanfish">
+          <img src="images/download (3).png" alt="Pacific fanfish" class="exhibit-fish">
+        </button>
+
+        <button class="fish-target" type="button" aria-label="Catch zebrafish">
+          <img src="images/download.png" alt="Zebrafish" class="exhibit-fish">
+        </button>
+
+        <button class="fish-target" type="button" aria-label="Catch salmon">
+          <img src="images/download (1).png" alt="Salmon" class="exhibit-fish">
+        </button>
+
+        <button class="fish-target" type="button" aria-label="Catch sunfish">
+          <img src="images/download (2).png" alt="Sunfish" class="exhibit-fish">
+        </button>
+
+      </div>
+    </section>
+
+    <section class="fishing">
+
+      <p id="message">
+        There are memories hidden beneath the water.
+      </p>
+
+      <button id="fishButton" type="button">🎣 CAST YOUR LINE</button>
+
+      <p id="counter">0/5 fish collected</p>
+
+      <p class="small-note">
+        Click the fishing button to cast. Collect all five fish to unlock the museum.
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

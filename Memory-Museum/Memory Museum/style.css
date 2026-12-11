@@ -1,0 +1,457 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(32, 39, 68);
+    color: rgb(255, 240, 212);
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    color: rgb(255, 182, 217);
+    font-size: 22px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+header p {
+    color: rgb(185, 197, 232);
+    font-size: 9px;
+}
+
+/* GAME LAYOUT */
+
+.game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* CITY */
+
+.city {
+    width: 100%;
+    min-height: 210px;
+    background-color: rgb(85, 87, 127);
+    border: 5px solid rgb(161, 139, 189);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.building {
+    background-color: rgb(57, 57, 87);
+    border: 5px solid rgb(233, 180, 207);
+    padding: 25px;
+    text-align: center;
+}
+
+.building h2 {
+    color: rgb(255, 207, 223);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.building p {
+    color: rgb(200, 196, 226);
+    font-size: 8px;
+    margin-bottom: 15px;
+}
+
+#museumDoor {
+    display: inline-block;
+    background-color: rgb(161, 110, 158);
+    padding: 15px;
+    color: white;
+    text-decoration: none;
+    border: 3px solid rgb(244, 197, 221);
+}
+
+/* POND */
+
+.pond {
+    width: 100%;
+    text-align: center;
+}
+
+.pond h2 {
+    margin-bottom: 20px;
+    color: rgb(158, 228, 237);
+}
+
+.water {
+    min-height: 180px;
+    width: 100%;
+    background-color: rgb(40, 107, 145);
+    border: 6px solid rgb(186, 227, 235);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    overflow: visible;
+}
+
+/* FISHING GAME FISH */
+
+.fish-target {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 110px;
+    width: 110px;
+    height: 90px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.fish-target img,
+.water .exhibit-fish {
+    display: block;
+    width: 110px;
+    height: 85px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.fish-target:hover {
+    transform: translateY(-5px);
+}
+
+/* HIDE CAUGHT FISH */
+
+.fish-target.caught {
+    display: none !important;
+}
+
+/* FISHING CONTROLS */
+
+.fishing {
+    text-align: center;
+    padding: 20px;
+}
+
+.fishing p {
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+#fishButton {
+    background-color: rgb(237, 145, 188);
+    color: rgb(41, 41, 67);
+    font-family: inherit;
+    font-size: 10px;
+    padding: 18px;
+    border: 4px solid rgb(255, 240, 212);
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#fishButton:hover {
+    background-color: rgb(255, 202, 225);
+    transform: translateY(-3px);
+}
+
+#counter {
+    color: rgb(158, 228, 237);
+}
+
+/* MUSEUM PAGE */
+
+.museum {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.exhibits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.exhibit {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(57, 57, 87);
+    border: 4px solid rgb(233, 180, 207);
+    padding: 20px;
+    width: 280px;
+    min-height: 180px;
+    text-align: center;
+}
+
+.exhibit h2 {
+    color: rgb(255, 207, 223);
+    font-size: 11px;
+}
+
+.exhibit p {
+    color: rgb(200, 196, 226);
+    line-height: 2;
+}
+
+.museum a {
+    background-color: rgb(161, 110, 158);
+    padding: 18px;
+    color: white;
+    text-decoration: none;
+    border: 3px solid rgb(244, 197, 221);
+}
+
+.exhibit-fish {
+    width: 110px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* MEMORY PHOTOS */
+
+.memory-photo {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    border: none;
+}
+
+/* MEMORY POPUP */
+
+.memory-story {
+    display: none;
+}
+
+.memory-popup {
+    background-color: rgb(57, 57, 87);
+    color: rgb(255, 240, 212);
+    border: 4px solid rgb(233, 180, 207);
+    padding: 30px;
+    width: 80%;
+    max-width: 450px;
+    margin: auto;
+    text-align: center;
+    font-family: inherit;
+}
+
+.memory-popup::backdrop {
+    background-color: rgba(15, 20, 40, 0.8);
+}
+
+.memory-popup p {
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+#closePopup {
+    background-color: rgb(237, 145, 188);
+    color: rgb(41, 41, 67);
+    font-family: inherit;
+    padding: 12px 18px;
+    border: 3px solid rgb(255, 240, 212);
+    cursor: pointer;
+}
+
+/* LIFE-STAGE PAGES */
+
+.life-page {
+    min-height: 100vh;
+}
+
+.page-wrap {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 22px 0 55px;
+}
+
+.back-link {
+    display: inline-block;
+    color: rgb(255, 207, 223);
+    text-decoration: none;
+    font-size: 9px;
+    line-height: 2;
+}
+
+.page-intro {
+    text-align: center;
+    padding: 24px 10px;
+}
+
+.page-intro h1 {
+    color: rgb(255, 182, 217);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.page-intro p {
+    color: rgb(185, 197, 232);
+    font-size: 9px;
+    line-height: 2;
+}
+
+.life-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0 30px;
+}
+
+.life-nav a {
+    display: inline-block;
+    background-color: rgb(161, 110, 158);
+    padding: 13px 14px;
+    color: white;
+    text-decoration: none;
+    border: 3px solid rgb(244, 197, 221);
+    font-size: 8px;
+    line-height: 1.8;
+}
+
+.life-nav a.active {
+    background-color: rgb(57, 57, 87);
+    color: rgb(255, 207, 223);
+}
+
+.section-heading {
+    color: rgb(158, 228, 237);
+    font-size: 12px;
+    text-align: center;
+    line-height: 2;
+    margin: 25px 0;
+}
+
+/* MEMORY COLLECTION */
+
+.memory-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.memory-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(57, 57, 87);
+    border: 4px solid rgb(233, 180, 207);
+    padding: 18px;
+    width: min(340px, 100%);
+    text-align: center;
+}
+
+/* PHOTOS KEEP THEIR ORIGINAL PROPORTIONS */
+
+.memory-card img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    border: none;
+}
+
+.memory-card h3 {
+    color: rgb(255, 207, 223);
+    font-size: 11px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.memory-card p {
+    color: rgb(200, 196, 226);
+    font-size: 9px;
+    line-height: 2;
+    margin: 0;
+}
+
+.empty-note {
+    color: rgb(200, 196, 226);
+    font-size: 10px;
+    line-height: 2;
+}
+
+.life-page footer {
+    text-align: center;
+    padding: 20px;
+    color: rgb(185, 197, 232);
+    font-size: 8px;
+    line-height: 2;
+}
+
+/* MUSEUM DOOR */
+
+.door-link.locked {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.door-link.unlocked {
+    opacity: 1;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .page-wrap {
+        width: calc(100% - 22px);
+    }
+
+    .life-nav a {
+        font-size: 7px;
+        padding: 10px;
+    }
+
+    .memory-card {
+        width: 100%;
+    }
+
+    .water {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .fish-target {
+        flex-basis: 75px;
+        width: 75px;
+        height: 75px;
+    }
+
+    .fish-target img,
+    .water .exhibit-fish {
+        width: 75px;
+        height: 75px;
+    }
+}
